@@ -1,0 +1,26 @@
+{
+  "category": "google-workspace",
+  "plugins": [
+    {
+      "name": "gdocs",
+      "version": "0.0.11",
+      "marketplaceId": "antigravity-plugins-official/plugin/gdocs",
+      "description": "Read, draft, format, and edit Google Docs.",
+      "skills": ["gdocs"]
+    },
+    {
+      "name": "gdrive",
+      "version": "0.0.13",
+      "marketplaceId": "antigravity-plugins-official/plugin/gdrive",
+      "description": "Search, upload, download, export, and share Google Drive files and folders.",
+      "skills": ["gdrive"]
+    },
+    {
+      "name": "gsheets",
+      "version": "0.0.10",
+      "marketplaceId": "antigravity-plugins-official/plugin/gsheets",
+      "description": "Read, write, format, and manage Google Sheets.",
+      "skills": ["gsheets"]
+    }
+  ]
+}
